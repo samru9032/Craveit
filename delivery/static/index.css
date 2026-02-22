@@ -1,0 +1,71 @@
+/* =========================
+   Global Reset & Base Style
+   ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #fce5e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =========================
+   Card Container
+   ========================= */
+.card {
+    background-color: #ffffff;
+    padding: 40px 35px;
+    width: 360px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   Heading
+   ========================= */
+.card h3 {
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.card h3 span {
+    color: #f7c2c2;
+    font-weight: 700;
+}
+
+/* =========================
+   Buttons (Links)
+   ========================= */
+.card a {
+    display: block;
+    text-decoration: none;
+    background-color: #f7c2c2;
+    color: #333;
+    padding: 12px 0;
+    margin: 12px 0;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+/* Hover & Active Effects */
+.card a:hover {
+    background-color: #fce5e5;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card a:active {
+    transform: scale(0.98);
+}
